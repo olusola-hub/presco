@@ -1,0 +1,67 @@
+@import "@fontsource/source-sans-3/400.css";
+@import "@fontsource/source-sans-3/500.css";
+@import "@fontsource/source-sans-3/600.css";
+@import "@fontsource/source-sans-3/700.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 16px;
+    background-color: #F7F5F0;
+    color: #17212B;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: "Source Sans 3", system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1F5C4A;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded bg-primary px-4 py-2.5 text-base font-semibold text-white transition-colors hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto;
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded border border-border-strong bg-surface px-4 py-2.5 text-base font-medium text-ink transition-colors hover:bg-canvas disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-danger {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded border border-danger bg-surface px-4 py-2.5 text-base font-medium text-danger transition-colors hover:bg-danger-soft disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .ticket-card {
+    @apply rounded border border-border-ticket bg-surface shadow-ticket;
+  }
+
+  .ticket-divider {
+    @apply border-t border-dashed border-border-strong;
+  }
+
+  .field-label {
+    @apply mb-1 block text-base font-medium text-ink;
+  }
+
+  .field-input {
+    @apply min-h-[44px] w-full rounded border border-border-strong bg-surface px-3 py-2 text-base text-ink placeholder:text-ink-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+
+  .mono-code {
+    @apply font-mono tracking-wide tabular-nums;
+  }
+}
